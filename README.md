@@ -197,4 +197,7 @@ I like that way of working. It fits how I think.
 </p>
 
 Brainmaxxing
+
 Ride or Die
+
+My future self is begging me to lock in
